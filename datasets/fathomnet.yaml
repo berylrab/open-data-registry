@@ -67,8 +67,6 @@ DataAtWork:
       NotebookURL: https://github.com/fathomnet/fathomnet-open-data/blob/main/get-to-know-a-dataset.ipynb
       AuthorName: MBARI
       AuthorURL: https://www.mbari.org/
-      Services:
-        - Amazon S3
   Tools & Applications:
     - Title: FathomNet Database
       URL: https://database.fathomnet.org
